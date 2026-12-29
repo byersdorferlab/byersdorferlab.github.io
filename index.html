@@ -6,8 +6,28 @@
   <title>Byersdorfer Laboratory | University of Minnesota</title>
   <meta name="description" content="The Byersdorfer Laboratory at the University of Minnesota Department of Pediatrics: lab news, research projects, publications, and personnel.">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://byersdorferlab.github.io/">
   <!-- Google Search Console verification: paste the meta tag Google gives you on the next line, then re-publish -->
 <meta name="google-site-verification" content="bXnKOwCXAHGm-fmWaZ_C_seq3s_OKGwLCgkoFkJ39zY" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchOrganization",
+  "name": "Byersdorfer Laboratory",
+  "alternateName": "Byersdorfer Lab",
+  "url": "https://byersdorferlab.github.io/",
+  "email": "byer0012@umn.edu",
+  "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Minnesota",
+    "url": "https://twin-cities.umn.edu/"
+  },
+  "location": {
+    "@type": "Place",
+    "name": "Masonic Cancer Research Building, University of Minnesota"
+  }
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -416,7 +436,7 @@
 
     .page-header .eyebrow::after { background: rgba(255,204,51,0.4); }
 
-    .page-header h1 {
+    .page-header h2 {
       font-family: 'Optima', Candara, 'Segoe UI', 'Lucida Grande', sans-serif;
       font-size: clamp(1.7rem, 3.5vw, 2.6rem);
       font-weight: 800;
@@ -839,14 +859,41 @@
     <!-- Lab Summary -->
     <div class="section">
       <div class="eyebrow">About the Lab</div>
-      <div id="summary-text"><div class="loading-msg">Loading…</div></div>
+      <!-- Starter text for search engines. The Google Sheet replaces it when the page loads. -->
+      <div id="summary-text"><p>The Byersdorfer Laboratory investigates the role of immune cell metabolism to help understand and shape disease and improve therapeutic outcomes. Our research focuses on two interconnected areas: understanding how metabolic reprogramming allows for the continued activity of pathological T cells in diseases like acute Graft-versus-Host Disease (GVHD), and addressing metabolic vulnerabilities to enhance both the effectiveness and durability of adoptive cellular therapies. By defining and manipulating the metabolic circuitry that governs immune cell function in these various contexts, we aim to leverage novel therapeutic targets that improve outcomes for cancer and bone marrow transplant patients alike. Additionally, we are collaborating with the Gordon Laboratory at the University of Minnesota to develop autologous patient-derived models of hematologic malignancy, in the process creating tools and workflows that can be used to better understand the variable responses to immunotherapies across patients.</p></div>
     </div>
 
     <!-- Updates -->
     <div class="section">
       <div class="eyebrow">Recent Updates</div>
       <div class="updates-stack" id="updates-list">
-        <div class="loading-msg">Loading updates…</div>
+        <div class="update-card">
+          <div class="update-card-top">
+            <div class="update-date-badge"><div class="update-date-text">December 3, 2026</div></div>
+            <div>
+              <div class="update-title">Lab Dinner</div>
+              <div class="update-body">Enjoyed a nice lab dinner out at TeaHouse celebrating everyone's hard work.</div>
+            </div>
+          </div>
+        </div>
+        <div class="update-card">
+          <div class="update-card-top">
+            <div class="update-date-badge"><div class="update-date-text">April 15, 2026</div></div>
+            <div>
+              <div class="update-title">Students at IMMUNOLOGY2026!</div>
+              <div class="update-body">Byersdorfer laboratory trainees Lukas, Bhavya, Ann, and Felicia spent a week last spring at the American Association of Immunologists' annual meeting, presenting their work and learning from the very best in the field!</div>
+            </div>
+          </div>
+        </div>
+        <div class="update-card">
+          <div class="update-card-top">
+            <div class="update-date-badge"><div class="update-date-text">December 21, 2025</div></div>
+            <div>
+              <div class="update-title">Publication Alert!</div>
+              <div class="update-body">The Byersdorfer laboratory is happy to announce publication of our recent work: "AMPK agonism optimizes the in vivo activation and antileukemic efficacy of chimeric antigen receptor T cells".</div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -877,13 +924,48 @@
   <div class="page-header">
     <div class="container">
       <div class="eyebrow">Research</div>
-      <h1>Projects</h1>
+      <h2>Projects</h2>
     </div>
   </div>
 
   <div class="container">
     <div class="projects-stack" id="projects-list">
-      <div class="loading-msg">Loading projects…</div>
+      <div class="project-card">
+        <div class="project-card-header"><div class="project-card-title">Bolstering CAR T Therapies via AMP-activated protein kinase (AMPK) Agonism</div></div>
+        <div class="project-card-body">
+          <div class="project-description">Though Chimeric Antigen Receptor T (CAR T) cells have found unprecedented success in treating hematologic malignancies, therapeutic outcomes are often limited by decreased longevity and limited in vivo function when CAR T cells are returned to the patient. Similarly, CAR T cells used in the treatment of solid tumors must overcome an immunosuppresive and metabolically barren tumor microenvironment. We have used xenograft leukemia models to demonstrate that exposing CAR T cells to the AMPK agonist, Compound 991, during their in vitro expansion greatly increases their in vivo efficacy and suggests an improvement in their long-term persistence. We are now seeking to replicate this unmitigated success in several solid tumor models. Additional directions include investigations into the direct targets of AMPK responsible for mediating these beneficial effects.</div>
+          <div class="project-meta-row">
+            <div class="project-meta-block">
+              <div class="meta-label">Publications</div>
+              <div class="pub-list">
+                <div class="pub-item"><a href="https://pubmed.ncbi.nlm.nih.gov/41423271/" target="_blank" rel="noopener" class="pub-link">AMPK agonism optimizes the in vivo activation and antileukemic efficacy of chimeric antigen receptor T cells (2025)</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-card-header"><div class="project-card-title">Inhibition of Fatty Acid Metabolism to Ameliorate Acute GVHD</div></div>
+        <div class="project-card-body">
+          <div class="project-description">Acute Graft-versus-Host Disease (GVHD) is a complication of allogeneic hematopoietic stem cell transplantation where alloreactive donor T cells proliferate and damage host tissues in the skin, liver, and gut. These alloreactive T cells undergo a significant metabolic shift as a result of their high energetic demands, including a pivot towards increased fatty acid oxidation (FAO). These adaptations, in turn, provide several promising targets for either genetic or pharmacological intervention. We use multiple models of GVHD to better characterize and then target metabolism in alloreactive T cells from murine transplants and human T cells in xenogeneic systems.</div>
+          <div class="project-meta-row">
+            <div class="project-meta-block">
+              <div class="meta-label">Publications</div>
+              <div class="pub-list">
+                <div class="pub-item"><a href="https://pubmed.ncbi.nlm.nih.gov/24046012/" target="_blank" rel="noopener" class="pub-link">Effector T cells require fatty acid metabolism during murine graft-versus-host disease (2013)</a></div>
+                <div class="pub-item"><a href="https://pubmed.ncbi.nlm.nih.gov/34291733/" target="_blank" rel="noopener" class="pub-link">Deletion of AMPK minimizes graft-versus-host disease through an early impact on effector donor T cells (2021)</a></div>
+                <div class="pub-item"><a href="https://pubmed.ncbi.nlm.nih.gov/38810258/" target="_blank" rel="noopener" class="pub-link">AMPK drives both glycolytic and oxidative metabolism in murine and human T cells during graft-versus-host disease (2024)</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-card-header"><div class="project-card-title">Development of Autologous Humanized Leukemia Models</div></div>
+        <div class="project-card-body">
+          <div class="project-description">Immunotherapies such as bispecific T-cell engagers (BiTEs) and chimeric antigen receptor (CAR) T cells have shown significant promise in treating hematologic malignancies. However, therapeutic responses vary between patients and across the different leukemia and lymphoma subtypes. A key challenge in optimizing these therapies is the lack of in vivo preclinical models that accurately reflect the biology of both the patient's immune system and their cancer cells. Many current patient-derived xenograft (PDX) models are performed in recipient mice which lack functional immune systems, while humanized mouse models typically involve healthy donor immune cells paired with cancer cells from an immunologically distinct donor. These immunologically mismatched, or allogeneic, models fail to replicate autologous immune-cancer cell dynamics and thus poorly model the effect the cancer microenvironment and therapy have on immune cell function. To overcome these limitations, we aim to develop innovative autologous humanized PDX models using leukemia and immune cells derived from the same patient. This project is conducted in collaboration with the Gordon Laboratory at the University of Minnesota.</div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -898,7 +980,7 @@
   <div class="page-header">
     <div class="container">
       <div class="eyebrow">Our Team</div>
-      <h1>Personnel</h1>
+      <h2>Personnel</h2>
     </div>
   </div>
 
@@ -1035,8 +1117,7 @@
         document.getElementById('hero-bg').style.backgroundImage = `url('${esc(imgUrl)}')`;
       }
     } catch (e) {
-      document.getElementById('summary-text').innerHTML =
-        `<div class="error-block">Unable to load lab summary. (${esc(e.message)})</div>`;
+      console.warn('Lab summary not refreshed from the sheet:', e.message);
     }
   }
 
@@ -1086,7 +1167,7 @@
       }).join('');
 
     } catch (e) {
-      el.innerHTML = `<div class="error-block">Unable to load updates. (${esc(e.message)})</div>`;
+      console.warn('Updates not refreshed from the sheet:', e.message);
     }
   }
 
@@ -1151,7 +1232,7 @@
       }).join('');
 
     } catch (e) {
-      el.innerHTML = `<div class="error-block">Unable to load projects. (${esc(e.message)})</div>`;
+      console.warn('Projects not refreshed from the sheet:', e.message);
     }
   }
 
